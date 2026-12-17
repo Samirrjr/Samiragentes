@@ -2,15 +2,13 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Freepi: iniciar con DeepSeek",
+      "label": "Freepi: iniciar agente",
       "type": "process",
       "command": "npx",
       "args": [
         "-y",
         "free-pi-cli@latest",
-        "--device-login",
-        "--model",
-        "deepseek-v4.1-flash"
+        "--device-login"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
