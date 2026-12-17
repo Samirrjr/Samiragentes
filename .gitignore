@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.free-pi/
+.pi/
+*recovery*.txt
+*.pem
+*.key
+*.log
